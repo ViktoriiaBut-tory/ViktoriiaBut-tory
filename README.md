@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Viktoriia! 👋
 
-<!--
-**ViktoriiaBut-tory/ViktoriiaBut-tory** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Full-Stack Developer | UK
 
-Here are some ideas to get you started:
+I'm a career changer with a background in IT product management and running my own business. I'm now focused on building practical web applications and growing as a full-stack developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I completed Full-Stack Developer training at GoIT and a Python Full-Stack Development Bootcamp at Primed Talent.
+
+### 🛠️ Tech Stack
+
+- **Frontend:** HTML5, CSS3, JavaScript, React
+- **Backend:** Python, Django, FastAPI
+- **Databases:** SQL, SQLite
+- **Testing & Tools:** pytest, Git, GitHub, VS Code
+
+### 🚀 Featured Project
+
+**JEPMS — Job & Employability Progression Management System**
+
+A Django-based web application for managing employers, vacancies and job applications, with CRUD functionality, authentication, database integration and automated testing.
+
+🔗 [View JEPMS on GitHub](https://github.com/ViktoriiaBut-tory/JEMPS-project)
